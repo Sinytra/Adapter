@@ -10,7 +10,7 @@ group = "org.sinytra.adapter"
 gradleutils.version {
     branches {
         suffixBranch()
-        suffixExemptedBranches("26.1.x")
+        suffixExemptedBranches("26.1.x", "26.4.x")
     }
 }
 
@@ -41,7 +41,7 @@ dependencies {
     implementation("com.mojang:logging:1.1.1")
     implementation("com.google.guava:guava:32.1.2-jre")
     implementation("org.slf4j:slf4j-api:2.0.0")
-    implementation("net.fabricmc:sponge-mixin:0.14.0+mixin.0.8.6")
+    implementation("net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7")
     compileOnly("org.jetbrains:annotations:24.0.1")
 
     api(platform("org.ow2.asm:asm-bom:9.8"))
