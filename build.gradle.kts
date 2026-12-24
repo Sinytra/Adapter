@@ -7,7 +7,7 @@ val versionMc = project.property("versionMc") as String
 gradleutils.version {
     branches {
         suffixBranch()
-        suffixExemptedBranches("26.1.x")
+        suffixExemptedBranches("26.1.x", "26.4.x")
     }
 }
 

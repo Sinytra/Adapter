@@ -552,5 +552,10 @@ public final class MixinBridge {
         public int getPriority() {
             return 0;
         }
+
+        @Override
+        public boolean isCompileTime() {
+            return false;
+        }
     }
 }
